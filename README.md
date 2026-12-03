@@ -2,7 +2,7 @@
 
 I build full-stack apps and AI agents that people can trust. I've finished my M.S. in Software Development at Utah Tech University (December 2026), and I'm open to remote developer roles starting January 2027.
 
-I'm a co-founder of [Humanym](https://humanym.com), where I built the web front end and the iOS and Android app. I build by directing AI coding agents (Claude Code) with the same steps every time: spec, plan, build, then review and test.
+I'm a co-founder of [Humanym](https://humanym.com), where I built the web front end and the iOS and Android app. I build with Claude Code as a working partner, not with one-shot prompts. We work out a spec and a plan together, I make the design calls, and I push back until the result is what I meant.
 
 ## Projects
 
