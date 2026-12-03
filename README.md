@@ -2,11 +2,11 @@
 
 I build full-stack apps and AI agents that people can trust. I've finished my M.S. in Software Development at Utah Tech University (December 2026), and I'm open to remote developer roles starting January 2027.
 
-I'm a co-founder of [Humanym](https://humanym.com), where I built the web front end and the iOS and Android app. I build with Claude Code. We work out a spec and a plan together, I make the design decisions, and we go back and forth until the result is what I had in mind.
+I'm a co-founder of [Humanym](https://humanym.com), where I built the web front end and the iOS and Android app ([4-minute video](https://youtu.be/xXavH_MrXtQ)). I build with Claude Code. We work out a spec and a plan together, I make the design decisions, and we go back and forth until the result is what I had in mind.
 
 ## Projects
 
-- **[Month of Meals](https://github.com/deanna-mason/month-of-meals)** is an AI agent that plans up to a month of meals around your calories and protein, with prep sheets and a shopping list. LangGraph.js, vector search and 995 automated tests.
+- **[Month of Meals](https://github.com/deanna-mason/month-of-meals)** is an AI agent that plans up to a month of meals around your calories and protein, with prep sheets and a shopping list. LangGraph.js, vector search and 995 automated tests. [Walkthrough video](https://youtu.be/urLNayrxRNw)
 - **[Wild West Bank](https://github.com/deanna-mason/wild-west-bank)** is a card-authorization bank API on AWS Lambda, called live by other students' clearinghouses during a class payment simulation.
 - **[Cone of Silence](https://github.com/deanna-mason/cone-of-silence)** is an invite-only, end-to-end encrypted video call room and podcast studio. Next.js, WebRTC and 1,138 tests. [Live site](https://www.coneofsilence.app)
 - **[Scribble Party](https://github.com/deanna-mason/scribble-party)** is a real-time multiplayer drawing game for phones, built on plain WebSockets with no frameworks. [Play it](https://scribbleparty.onrender.com/)
